@@ -11,6 +11,6 @@ func LastN(items []string, n int) []string {
 		return out
 	}
 	out := make([]string, n)
-	copy(out, items[len(items)-n+1:])
+	copy(out, items[len(items)-n:])
 	return out
 }
