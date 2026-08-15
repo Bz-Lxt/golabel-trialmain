@@ -14,10 +14,10 @@ func Classify(err error) string {
 	if err == nil {
 		return "ok"
 	}
-	if err == ErrExpired {
+	if errors.Is(err, ErrExpired) {
 		return "expired"
 	}
-	if err == ErrDenied {
+	if errors.Is(err, ErrDenied) {
 		return "denied"
 	}
 	return "unknown"
